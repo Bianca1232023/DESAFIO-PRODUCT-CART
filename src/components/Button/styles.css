@@ -1,0 +1,35 @@
+.buttonClick{
+        position: absolute;
+        transform: translateX(-50%);
+        left: 50%;
+        bottom: -18px;
+        z-index: 10;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 10px 20px;
+        border-radius: 30px;
+        background: #fff;
+        color: #38221d;
+        border: 1px solid #9b8277;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        cursor: pointer;
+        font-size: 0.9rem;
+        font-weight: 600;
+        white-space: nowrap;
+}
+
+.buttonClick:hover {
+        border-color: var(--accent);
+        color: var(--accent);
+}
+
+.buttonClick img{
+        width: 16px;
+        height: 16px;
+}
+
+.buttonChanged{
+        display: none;
+}

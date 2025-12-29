@@ -1,0 +1,58 @@
+.Product-container{
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 12px;
+    box-shadow: var(--shadow);
+    overflow: visible;
+}
+
+.Product-image-wrapper{
+    position: relative;
+    margin-bottom: 8px;
+}
+
+
+
+.card-add{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 82px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 14px;
+    background: var(--card);
+    border-radius: 24px;
+    border: 1px solid rgba(199,58,15,0.12);
+    color: var(--accent);
+    cursor: pointer;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.06);
+    font-weight: 600;
+}
+
+.card-add svg{width:16px;height:16px}
+
+.Text-content{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 20px 6px 6px 6px;
+}
+
+.subtitles{
+    font-size: 0.9rem;
+    color: var(--muted);
+    text-transform: capitalize;
+}
+
+.description{
+    font-weight: 700;
+    font-size: 1rem;
+    color: #38221d;
+}
+
+.price{
+    color: var(--accent);
+    font-weight: 700;
+}

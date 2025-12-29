@@ -1,0 +1,64 @@
+@font-face {
+    font-family: 'Red Hat';
+    src: url('./assets/fonts/RedHatText-VariableFont_wght.ttf') format('truetype');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
+:root{
+    --bg: #f8efe9; 
+    --card: #ffffff;
+    --accent: #c73a0f;
+    --muted: #9b8277;
+    --radius: 12px;
+    --shadow: 0 8px 20px rgba(19, 17, 16, 0.06);
+    --container-width: 1100px;
+}
+
+*{box-sizing: border-box}
+body{
+    font-family: 'Red Hat', sans-serif;
+    background: #f4edebff;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: var(--bg);
+    color: #2b2b2b;
+}
+
+.app-wrapper{
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.app-header h1{
+    font-size: 40px;
+    margin: 0 0 24px 0;
+    color: #3a221a;
+    font-weight: 700;
+}
+
+.app-main{
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 28px;
+    align-items: start;
+}
+
+.sidebar{
+    position: sticky;
+    top: 28px;
+}
+
+@media (max-width: 900px){
+    .app-main{
+        grid-template-columns: 1fr;
+    }
+    .sidebar{
+        order: 2;
+        position: static;
+        margin-top: 20px;
+    }
+}

@@ -1,0 +1,21 @@
+.image-card-border {
+  border: 2px solid #c73a0f;
+}
+
+.image-card{
+    width: 100%;
+    height: 190px;
+    background: #fff;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.image-card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}

@@ -1,0 +1,146 @@
+.cart-container {
+    background: var(--card);
+    border-radius: var(--radius);
+    padding: 24px;
+    width: 100%;
+    box-shadow: var(--shadow);
+    max-width: 400px;
+}
+
+.cart-header {
+    font-weight: 700;
+    color: #3a221a;
+    margin-bottom: 24px;
+    font-size: 18px;
+}
+
+.cart-body {
+    min-height: 160px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.cart-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.cart-item {
+    padding: 12px 0;
+    border-bottom: 1px solid #e8e8e8;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.cart-item:last-child {
+    border-bottom: none;
+}
+
+.cart-item-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    gap: 12px;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-name {
+    font-weight: 600;
+    color: #3a221a;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.cart-item-details {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    font-size: 12px;
+}
+
+.cart-item-quantity {
+    color: #c73b0f;
+    font-weight: 700;
+}
+
+.cart-item-price {
+    color: #9c8c74;
+}
+
+.cart-item-total {
+    color: #3a221a;
+    font-weight: 700;
+    margin-left: auto;
+}
+
+.cart-item-remove {
+    background: none;
+    border: none;
+    color: #c73b0f;
+    cursor: pointer;
+    font-size: 16px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    height: 20px;
+}
+
+.cart-item-remove:hover {
+    opacity: 0.7;
+}
+
+.cart-footer {
+    margin-top: 16px;
+    padding-top: 16px;
+    border-top: 1px solid #e8e8e8;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.cart-total-price {
+    font-size: 28px;
+    font-weight: 700;
+    color: #3a221a;
+}
+
+.cart-delivery-info {
+    text-align: center;
+    color: #9c8c74;
+    font-size: 12px;
+    margin: 12px 0;
+}
+
+.cart-confirm-btn {
+    width: 100%;
+    background-color: #c73b0f;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.cart-confirm-btn:hover {
+    background-color: #a63214;
+}
