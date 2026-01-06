@@ -1,3 +1,5 @@
 export { default as DecrementIcon } from './DecrementIcon'
 export { default as IncrementIcon } from './IncrementIcon'
 export { Cart } from './Cart'
+export { NoItems } from './NoItems'
+export { default as OrderItems } from './Order'
